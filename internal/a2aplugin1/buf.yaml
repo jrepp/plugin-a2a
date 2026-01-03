@@ -1,0 +1,4 @@
+version: v1
+name: buf.build/plugin-a2a/a2a
+deps:
+  - buf.build/googleapis/googleapis

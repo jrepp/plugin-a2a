@@ -1,0 +1,8 @@
+.gocache/
+/bin/
+/plugins/
+/internal/a2aplugin1/gen/
+/gen/
+/a2a-protocol/
+/a2a-go/
+/terraform-plugin-go-template/
